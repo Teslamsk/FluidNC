@@ -70,6 +70,7 @@ idf_component_register(SRCS BTConfig.cpp
 							Kinematics/Kinematics.cpp
 							Kinematics/Midtbot.cpp
 							Kinematics/ParallelDelta.cpp
+							Kinematics/QuadPlotter.cpp
 							Kinematics/WallPlotter.cpp
 							Listeners/RGBLed.cpp
 							Machine/Axes.cpp

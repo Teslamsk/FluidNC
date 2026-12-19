@@ -243,6 +243,7 @@ SECTIONS = [
     # into config_items.yaml, the generated schema, and the spec doc.
     ("kinematics.parallel_delta", [("Kinematics/ParallelDelta.cpp", "ParallelDelta")], None),
     ("kinematics.WallPlotter", [("Kinematics/WallPlotter.cpp", "WallPlotter")], None),
+    ("kinematics.QuadPlotter", [("Kinematics/QuadPlotter.cpp", "QuadPlotter")], None),
     ("kinematics.CoreXY", [("Kinematics/CoreXY.cpp", "CoreXY")], None),
     (
         "kinematics.midtbot",
