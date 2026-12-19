@@ -65,6 +65,7 @@
     <ClInclude Include="FluidNC\src\Spindles\RelaySpindle.h" />
     <ClInclude Include="FluidNC\src\Kinematics\WallPlotter.h" />
     <ClInclude Include="FluidNC\src\Kinematics\Midtbot.h" />
+    <ClInclude Include="FluidNC\src\Kinematics\XMachine.h" />
     <ClInclude Include="FluidNC\src\Planner.h" />
     <ClInclude Include="FluidNC\src\Logging.h" />
     <ClInclude Include="FluidNC\src\MotionControl.h" />
@@ -297,6 +298,7 @@
     <ClCompile Include="FluidNC\src\WebUI\InputBuffer.cpp" />
     <ClCompile Include="FluidNC\src\Kinematics\Midtbot.cpp" />
     <ClCompile Include="FluidNC\src\Kinematics\WallPlotter.cpp" />
+    <ClCompile Include="FluidNC\src\Kinematics\XMachine.cpp" />
     <ClCompile Include="FluidNC\src\Kinematics\Cartesian.cpp" />
     <ClCompile Include="FluidNC\src\Configuration\Parser.cpp" />
     <ClCompile Include="FluidNC\src\lineedit.cpp" />
